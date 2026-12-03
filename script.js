@@ -22,7 +22,7 @@ const productos = [
     {
         id: 2,
         nombre: "Creatina ON - 120 Servicios",
-        precio: 55,
+        precio: 50,
         imagen: "014.jpg",
         descripcion: "Ayuda a mejorar la fuerza, la potencia y el rendimiento en entrenamientos intensos, y apoyan la recuperación muscular."
     },
@@ -36,7 +36,7 @@ const productos = [
     {
         id: 4,
         nombre: "Creatina ON - 60 servicios - Sabor: Fresa",
-        precio: 35,
+        precio: 30,
         imagen: "ON60S.png",
         descripcion: "Ayuda a mejorar la fuerza, la potencia y el rendimiento en entrenamientos intensos, y apoyan la recuperación muscular."
     },
@@ -50,7 +50,7 @@ const productos = [
     {
         id: 6,
         nombre: "Zinc - 100 Servicios",
-        precio: 20,
+        precio: 18,
         imagen: "zinc.jpg",
         descripcion: "Apoya el sistema inmune"
     },
@@ -64,14 +64,14 @@ const productos = [
     {
         id: 8,
         nombre: "Creatina Dimatize (99.9% PUREZA) - 60 Servicios",
-        precio: 45,
+        precio: 40,
         imagen: "dimatize.jpg",
         descripcion: "Creatina monohidratada de alta pureza (99.9%), en presentación de 60 servicios."
     },
     {
         id: 9,
         nombre: "Creatina NUTREX - 60 Servicios",
-        precio: 30,
+        precio: 25,
         imagen: "nutrex60s.jpg",
         descripcion: "Ayuda a mejorar la fuerza, la potencia y el rendimiento en entrenamientos de alta intensidad, y apoya la recuperación muscular."
     },
@@ -85,7 +85,7 @@ const productos = [
     {
         id: 11,
         nombre: "Beta Alanina - Beyond Raw - 30 Servicios",
-        precio: 36,
+        precio: 35,
         imagen: "beta.jpg",
         descripcion: "Retrasa la fatiga muscular y mejora el rendimiento en ejercicios de alta intensidad."
     },
@@ -99,7 +99,7 @@ const productos = [
     {
         id: 13,
         nombre: "BPI Sports A-HD Elite/Potenciador de Testosterona Sólido para Hombres",
-        precio: 40,
+        precio: 35,
         imagen: "BPITESTO.png",
         descripcion: "2 Productos en 1 - Suplemento de doble acción formulado para optimizar los niveles de testosterona, incrementar la fuerza y potenciar el rendimiento físico."
     }
