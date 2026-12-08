@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>Panel de control · ProEvidence</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="cargando" class="pantalla-centro">Cargando…</div>
+
+<div id="login" class="pantalla-centro" hidden>
+  <form id="form-login" class="tarjeta login">
+    <h1>Panel de control</h1>
+    <p class="suave">Inicia sesión para ver tu negocio.</p>
+    <label class="campo"><span>Correo</span><input name="email" type="email" autocomplete="username" required></label>
+    <label class="campo"><span>Contraseña</span><input name="password" type="password" autocomplete="current-password" required></label>
+    <p id="login-error" class="error" hidden></p>
+    <button class="btn primario" type="submit">Entrar</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="top-fila">
+      <div class="marca"><span class="logo" aria-hidden="true">PE</span><div><strong id="nombre-negocio"></strong><small>Panel de control</small></div></div>
+      <div id="barra-periodo" class="periodo"></div>
+    </div>
+    <nav id="nav" aria-label="Secciones"></nav>
+  </header>
+  <main id="vista"></main>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+
+<script src="config.js"></script>
+<script src="calc.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
