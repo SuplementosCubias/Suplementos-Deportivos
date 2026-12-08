@@ -5,6 +5,6 @@
 window.CONFIG = {
   NOMBRE_NEGOCIO: 'ProEvidence El Salvador',
   MONEDA: 'USD',
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: '',
+  SUPABASE_URL: 'https://ugiaqjeploqgcqnlzzvy.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_lr-SadKxtv8rcMwZd68i1A_jiG47zi0',
 };
