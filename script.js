@@ -13,13 +13,6 @@ const formasDePago = [
 
 const productos = [
     {
-        id: 1,
-        nombre: "Creatina Planitum - 80 Servicios",
-        precio: 40,
-        imagen: "001.jpg",
-        descripcion: "Ayuda a mejorar la fuerza, la potencia y el rendimiento en entrenamientos intensos, y apoyan la recuperación muscular"
-    },
-    {
         id: 2,
         nombre: "Creatina ON - 120 Servicios",
         precio: 50,
