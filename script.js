@@ -27,13 +27,6 @@ const productos = [
         descripcion: "Apoya huesos y dientes, la absorción del calcio y el sistema inmune."
     },
     {
-        id: 4,
-        nombre: "Creatina ON - 60 servicios - Sabor: Fresa",
-        precio: 30,
-        imagen: "ON60S.png",
-        descripcion: "Ayuda a mejorar la fuerza, la potencia y el rendimiento en entrenamientos intensos, y apoyan la recuperación muscular."
-    },
-    {
         id: 5,
         nombre: "Omega 3 - 100 servicios",
         precio: 25,
@@ -55,25 +48,11 @@ const productos = [
         descripcion: "Apoya músculos y nervios, y la relajación muscular"
     },
     {
-        id: 8,
-        nombre: "Creatina Dimatize (99.9% PUREZA) - 60 Servicios",
-        precio: 40,
-        imagen: "dimatize.jpg",
-        descripcion: "Creatina monohidratada de alta pureza (99.9%), en presentación de 60 servicios."
-    },
-    {
         id: 9,
         nombre: "Creatina NUTREX - 60 Servicios",
         precio: 25,
         imagen: "nutrex60s.jpg",
         descripcion: "Ayuda a mejorar la fuerza, la potencia y el rendimiento en entrenamientos de alta intensidad, y apoya la recuperación muscular."
-    },
-    {
-        id: 10,
-        nombre: "Nutricost D3 K2 - 120 Servicios",
-        precio: 25,
-        imagen: "k2d3.png",
-        descripcion: "Combina vitamina D3, que apoya los huesos, los dientes y el sistema inmune, con vitamina K2, que ayuda a que el calcio se aproveche en los huesos."
     },
     {
         id: 11,
