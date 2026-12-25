@@ -36,23 +36,9 @@ const productos = [
     {
         id: 6,
         nombre: "Zinc - 100 Servicios",
-        precio: 18,
+        precio: 20,
         imagen: "zinc.jpg",
         descripcion: "Apoya el sistema inmune"
-    },
-    {
-        id: 7,
-        nombre: "Citrato de Magnesio - 120 Servicios",
-        precio: 25,
-        imagen: "magnesionowfods.jpg",
-        descripcion: "Apoya músculos y nervios, y la relajación muscular"
-    },
-    {
-        id: 9,
-        nombre: "Creatina NUTREX - 60 Servicios",
-        precio: 25,
-        imagen: "nutrex60s.jpg",
-        descripcion: "Ayuda a mejorar la fuerza, la potencia y el rendimiento en entrenamientos de alta intensidad, y apoya la recuperación muscular."
     },
     {
         id: 11,
@@ -62,19 +48,20 @@ const productos = [
         descripcion: "Retrasa la fatiga muscular y mejora el rendimiento en ejercicios de alta intensidad."
     },
     {
-        id: 12,
-        nombre: "Multivitamínico líquido MaryRuths, para adultos y niños, general",
-        precio: 40,
-        imagen: "MARYRUTHS.png",
-        descripcion: "Ayuda a complementar la nutrición diaria, aportar antioxidantes y respaldar el sistema inmunitario y los niveles de energía"
-    },
-    {
         id: 13,
         nombre: "BPI Sports A-HD Elite/Potenciador de Testosterona Sólido para Hombres",
         precio: 35,
         imagen: "BPITESTO.png",
         descripcion: "2 Productos en 1 - Suplemento de doble acción formulado para optimizar los niveles de testosterona, incrementar la fuerza y potenciar el rendimiento físico."
-    }
+    },
+       {
+        id: 14,
+        nombre: "Melatonina 10 mg sabor fresa - Apoyo para el sueño en adultos",
+        precio: 20,
+        imagen: "melatonina3mg.png",
+        descripcion: "Apoyo para el sueño en adultos, para el insomnio ocasional, no requiere agua, 100% libre de medicamentos, no crea hábito."
+    },
+   
 ];
 
 /* =========================================
